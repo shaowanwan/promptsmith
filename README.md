@@ -12,6 +12,9 @@ style, camera, lighting), but people usually start with a few words and do not k
   suggests a fix, and the user's feedback is applied to one aspect at a time (for example only the lighting) instead
   of rewriting the whole prompt.
 
+The goal is **human-AI co-creation**: the model contributes ideas and details, while the user stays in charge of the
+creative decisions.
+
 **Same idea, "a woman reading in a library":**
 
 | | | | |
